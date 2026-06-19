@@ -1,0 +1,4 @@
+Machine learning models learn patterns from data instead of following hand written rules.
+A typical pipeline involves collecting data, cleaning it, choosing useful features and then
+training an algorithm such as a decision tree or a neural network. Once trained, the model
+is evaluated on unseen data to check how well it generalizes before it is deployed.
